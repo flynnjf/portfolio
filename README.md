@@ -1,15 +1,15 @@
 # Data Science Portfolio- Flynn Fatur
-
-This is a working portfolio for major projects I've completed in my time in the Data Analytics and Computational Social Science (DACSS) program at UMass Amherst.
-
 <p align="left">
   <img src="ffatur_umass_edu-e89c0b49-edit.jpg" alt="Flynn Fatur" width="150" />
 </p>
+Hi, I'm Flynn! This is a working portfolio for major projects I've completed in my time as a graduate student in the Data Analytics and Computational Social Science (DACSS) program at UMass Amherst. I focus mainly on public safety and criminology research
+
+###About me
 
 Email: ffatur@umass.edu
 LinkedIn: https://www.linkedin.com/in/flynnjfatur/
 
-### Languages: RStudio, Python, SQL
+Languages: RStudio, Python, SQL
 
 ### Projects
 - **FBI Hate Crime Database (2024) Analysis, Data Cleaning and Preprocessing** — [View Repository](https://github.com/flynnjfHCDataClean)
