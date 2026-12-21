@@ -7,5 +7,5 @@ DACSS M.S. University of Massachusetts, Amherst
 Research Assistant, School of Public Policy
 
 ### Projects
-- FBI Hate Crime Database (2024) Analysis
+- FBI Hate Crime Database (2024) Analysis, Data Cleaning and Preprocessing
 - Thesis: Campus Communities and Policing
