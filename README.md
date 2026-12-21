@@ -5,7 +5,7 @@ This is a working portfolio for major projects I've completed in my time in the 
 Email: ffatur@umass.edu
 LinkedIn: https://www.linkedin.com/in/flynnjfatur/
 
-###Languages: RStudio, Python, SQL
+### Languages: RStudio, Python, SQL
 
 ### Projects
 - **FBI Hate Crime Database (2024) Analysis, Data Cleaning and Preprocessing** — [View Repository](https://github.com/flynnjfHCDataClean)
