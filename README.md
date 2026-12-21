@@ -15,7 +15,13 @@ Languages: RStudio, Python, SQL
 - **FBI Hate Crime Database (2024) Analysis, Data Cleaning and Preprocessing** — [View Repository](https://github.com/flynnjfHCDataClean)
 
 In this project, I use data preprocessing techniques to clean country-wide records identifying unique incidents that were reported across the 50 United States and its territories
+
+- **Chicago Police Department Officer Pairs (2024) Social Network Analysis** [View Repository]
+This project uses a database of all traffic stops and searches made in the city of Chicago in 2024, and pairs officers identified as using the same patrol vehicle into partner dyads, while mapping the frequency of their stops and searches.
+
+
+  Coming soon!
   
-- Thesis: Campus Communities and Policing
+- Thesis: Campus Communities and Policing [View Repository]
 
   Coming soon!
