@@ -1,7 +1,9 @@
 # Data Science Portfolio- Flynn Fatur
 
 This is a working portfolio for major projects I've completed in my time in the Data Analytics and Computational Social Science (DACSS) program at UMass Amherst
+
 <img src="ffatur_umass_edu-e89c0b49-edit.jpg" alt="Flynn Fatur" width="150" align="right" />
+
 Email: ffatur@umass.edu
 LinkedIn: https://www.linkedin.com/in/flynnjfatur/
 
